@@ -1,5 +1,7 @@
 # Masroofy API
 
+![CI](https://github.com/Olavenko/masroofy-api/actions/workflows/build.yml/badge.svg?branch=main)
+
 A learning-focused Expense Tracker API built with ASP.NET Core Minimal APIs.
 
 ## Purpose
@@ -43,5 +45,5 @@ Currently, the primary domain models defined are:
 - ✅ `Expense` entity created
 - ✅ Entity Framework Core & SQL Server packages installed
 - ✅ Database context and migrations setup
-- 🔲 Minimal API endpoints
+- ✅ Expense CRUD endpoints (Minimal API)
 - 🔲 Identity & JWT Authentication
